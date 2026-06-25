@@ -1,0 +1,24 @@
+{
+  "short_name": "葡语助手",
+  "name": "欧洲葡萄牙语学习助手",
+  "description": "学习欧洲葡萄牙语，含AI翻译和对话练习",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a3a5c",
+  "background_color": "#1a3a5c"
+}
